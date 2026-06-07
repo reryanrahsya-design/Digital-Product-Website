@@ -3,38 +3,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reryan | Digital Store</title>
+    <title>Prompt Seribuan | Hub Link</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
-        body { background-color: #0b0f19; color: #e2e8f0; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 30px 20px; }
-        .wrapper { width: 100%; max-width: 420px; text-align: center; }
-        .profile-img { width: 96px; height: 96px; border-radius: 50%; background: #1e293b; margin-bottom: 16px; object-fit: cover; border: 2px solid #38bdf8; }
-        h1 { font-size: 1.5rem; color: #ffffff; margin-bottom: 24px; }
-        .link-card { display: block; background: #172033; border: 1px solid #22314d; border-radius: 12px; padding: 18px; margin-bottom: 12px; text-decoration: none; color: #ffffff; font-weight: 500; transition: all 0.2s; }
-        .link-card:hover { border-color: #38bdf8; background: #1e293b; }
-        footer { margin-top: 40px; font-size: 0.75rem; color: #475569; }
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+        }
+        
+        body { 
+            background-color: #121214; /* Abu-abu gelap elegan */
+            color: #e2e8f0; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh; 
+            padding: 40px 20px; 
+        }
+        
+        .wrapper { 
+            width: 100%; 
+            max-width: 420px; 
+            text-align: center; 
+        }
+        
+        .profile-img { 
+            width: 105px; 
+            height: 105px; 
+            border-radius: 50%; 
+            margin-bottom: 16px; 
+            object-fit: cover; 
+            border: 2px solid #38bdf8; /* Accent border biru tipis */
+            box-shadow: 0 4px 12px rgba(56, 189, 248, 0.2);
+        }
+        
+        h1 { 
+            font-size: 1.5rem; 
+            color: #ffffff; 
+            margin-bottom: 10px; 
+            font-weight: 700; 
+            letter-spacing: -0.02em;
+        }
+        
+        .deskripsi { 
+            font-size: 0.9rem; 
+            color: #94a3b8; 
+            margin-bottom: 36px; 
+            line-height: 1.5; 
+            padding: 0 15px; 
+            font-weight: 400;
+        }
+        
+        .link-card { 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #1a1a1e; /* Card abu-abu sedikit lebih terang dari bg */
+            border: 1px solid #2a2a30; 
+            border-radius: 14px; 
+            padding: 16px; 
+            margin-bottom: 14px; 
+            text-decoration: none; 
+            color: #ffffff; 
+            font-weight: 500; 
+            font-size: 0.95rem;
+            transition: all 0.25s ease; 
+        }
+        
+        /* Efek Hover / Touch di HP */
+        .link-card:hover { 
+            border-color: #38bdf8; 
+            background: #222227; 
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(56, 189, 248, 0.1);
+        }
+        
+        /* Tombol Spesial Lynk.id Utama */
+        .lynk-utama {
+            background: linear-gradient(135deg, #1e293b, #111827);
+            border-color: #38bdf8;
+        }
+        
+        footer { 
+            margin-top: 50px; 
+            font-size: 0.75rem; 
+            color: #4b5563; 
+            letter-spacing: 0.05em;
+        }
     </style>
 </head>
 <body>
     <div class="wrapper">
-        <img src="https://imgur.com/a/wHgoSLH">
-        <h1>Area Digital</h1>
-        <p style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 24px; padding: 0 20px;">
-    Upgrade diri lo, di Era digital yang sekarang
-</p>
+        <img src="https://i.imgur.com/vA6X7vF.jpeg" alt="Prompt Seribuan" class="profile-img">
+        
+        <h1>Prompt Seribuan</h1>
 
+        <p class="deskripsi">Upgrade diri lo, Jangan mau ketinggalan di era digital ini</p>
 
-        <!-- Link ke Lynk.id kamu -->
-        <a href="https://lynk.id/reryan" target="_blank" class="link-card">
-            🛒 Buka Toko Digital Utama
+        <a href="https://lynk.id/reryan" target="_blank" class="link-card lynk-utama">
+            🛒 Buka Toko Digital Resmi (Lynk.id)
         </a>
 
-        <a href="https://lynk.id/reryan" target="_blank" class="link-card">
-            ✨ Cek Semua Produk Digital
+        <a href="https://www.instagram.com/ppt.rey?igsh=MW42YTR2YjI1MGJpdQ==" target="_blank" class="link-card">
+            📸 Ikuti di Instagram @ppt.rey
+        </a>
+
+        <a href="https://tiktok.com/@prompt_seribuan" target="_blank" class="link-card">
+            🎵 Pantau Konten di TikTok
         </a>
 
         <footer>
-            © 2026 RERYAN
+            © 2026 PROMPT SERIBUAN
         </footer>
     </div>
 </body>
